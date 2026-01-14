@@ -1,0 +1,24 @@
+# Entorno y Configuración
+.env
+.env.local
+.venv
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Archivos de IDE/AI (IMPORTANTE: No subir claves)
+.claude/
+.vscode/
+.idea/
+
+# Archivos de documentación interna temporal
+implementation_plan.md
+LSP_EXPLICACION.md
+
+# Base de datos local
+*.sqlite
+*.db
+
+# Logs
+*.log
